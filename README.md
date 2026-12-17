@@ -1,4 +1,6 @@
 # easyroot-modules
-modules for easyroot/easy-root
 
-To put easyroot modules on github you need to go to: upload.bat or upload.sh
+Módulos para o easyroot/easy-root.
+
+## Publicando um módulo
+Use o `upload.bat` (Windows) ou `upload.sh` para enviar módulos ao GitHub.
